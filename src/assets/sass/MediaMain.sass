@@ -1,0 +1,292 @@
+
+@media (max-width: 1200px)
+
+@media (max-width: 991px)
+
+@media (max-width: 768px)
+	.Container
+		padding: 12px 12px 0 12px
+	.Header
+		// height: 36px
+		// width: 744px
+		z-index: 20
+		&__Logo
+			font-size: 36px
+		&__Menu
+			position: fixed
+			top: -100%
+			left: 0
+			width: 100%	
+			height: 100vh
+			padding: 12px
+			flex-direction: column
+			justify-content: center
+			align-items: center
+			gap: 30px
+			background-color: rgba(192,192,192, .8 ) 
+			transition: 0.6s all
+			z-index: 10
+			li
+				a
+					color: #0b010d
+					font-size: 20px
+		&__MenuActive
+			top: 0						
+		&__Hamburger
+			display: block
+			position: absolute
+			right: 16px
+			top: 22px
+			width: 26px
+			height: 16px
+			z-index: 20
+			div
+				display: block
+				width: 100%
+				height: 2px
+				margin-bottom: 5px
+				background: #FFFFFF
+				transition: 0.6s all
+		&__HamburgerActive
+			div
+				margin-bottom: -2px
+				&:nth-child(1)
+					transform: translateY(3px)  rotate(-45deg)
+				&:nth-child(2)
+					display: none
+				&:nth-child(3)
+					transform: translateY(3px) rotate(45deg)
+	.Hero
+		&__Visual
+			width: 300px
+			h1
+				font-size: 21px
+			p
+				font-size: 12px
+		&__People
+			gap: 8px
+			h4
+				font-size: 10px
+	.Video
+		h3
+			font-size: 18px
+	.Comments
+		&__Box
+			li
+				&:focus	
+					transform: scale(1.1)
+					transition: 0.7s
+					box-shadow: 0 0 11px #f4ebebc3
+					
+		&__Person
+			margin-top: 4px
+
+@media (max-width: 575px)
+	.Container
+		padding: 12px 12px 0 12px
+	.Header
+		height: 36px
+		// width: 366px
+		z-index: 20
+		&__Logo
+			font-size: 24px
+		&__Menu
+			position: fixed
+			top: -100%
+			left: 0
+			width: 100%	
+			height: 100vh
+			padding: 12px
+			flex-direction: column
+			justify-content: center
+			align-items: center
+			gap: 30px
+			background-color: rgba(192,192,192, .8 ) 
+			transition: 0.6s all
+			z-index: 10
+			li
+				a
+					color: #0b010d
+					font-size: 20px
+		&__MenuActive
+			top: 0						
+		&__Hamburger
+			display: block
+			position: absolute
+			right: 12px
+			top: 20px
+			width: 26px
+			height: 16px
+			z-index: 20
+			div
+				display: block
+				width: 100%
+				height: 2px
+				margin-bottom: 5px
+				background: #FFFFFF
+				transition: 0.6s all
+		&__HamburgerActive
+			div
+				margin-bottom: -2px
+				&:nth-child(1)
+					transform: translateY(3px)  rotate(-45deg)
+				&:nth-child(2)
+					display: none
+				&:nth-child(3)
+					transform: translateY(3px) rotate(45deg)
+					
+	.Hero
+		width: 365px
+		padding: 32px 0 0 0
+		flex-direction: column-reverse
+		align-items: center
+		&__Visual
+			height: 225px
+			margin-top: 16px
+			h1
+				text-align: center
+				font-size: 20px
+			p
+				margin-top: 8px
+				font-size: 10px
+				line-height: 18px
+				text-align: center
+		&__Invite
+			margin-top: 16px
+			justify-content: center
+			button
+				width: 121px
+				height: 33px
+			h5
+				font-size: 11px
+		&__People
+			margin-top: 16px
+			justify-content: center
+			ul
+				li
+					a
+						img
+							width: 32px
+							height: 32px
+			h4
+				font-size: 10px
+		&__Cinematic
+			width: 355px
+			height: 418px
+			h2
+				font-size: 18px
+			p
+				width: 232px
+				font-size: 12px
+				br
+					display: none
+	.Game
+		margin-top: 24px
+		&__Wrapper
+			height: 399px
+			flex-direction: column
+			gap: 16px
+		&__Glasses
+			justify-content: center
+			gap: 18px
+			img
+				width: 160px
+				height: 240px
+		&__Experience
+			width: 360px
+			padding-top: 0
+			h2
+				font-size: 18px
+				text-align: center
+				br
+					display: none
+			p
+				margin-top: 6px
+				font-size: 12px
+				line-height: 18px
+				text-align: center
+			button
+				width: 97px
+				height: 33px
+				display: block
+				margin: 0 auto
+				margin-top: 16px
+				font-size: 14px
+	.Video
+		margin-top: 24px
+		&__Wrapper
+			padding: 8px 48px 8px 8px
+			flex-direction: column
+			gap: 8px
+	.Comments
+		&__Wrapper
+			width: 366px
+			height: 226px
+			padding: 12px 17px
+			h3
+				font-size: 18px	
+			p
+				margin-top: 8px
+				font-size: 9px
+				line-height: 14px
+				br
+					display: none
+		&__Box
+			li
+				width: 282px
+				height: 131px
+				padding: 10px 16px
+				h4
+					font-size: 10px
+				h5
+					font-size: 7px
+				a
+					font-size: 7px
+		&__List-One
+			display: none
+		&__List-Three
+			display: none
+	.Values
+		margin-top: 24px
+		padding: 0
+		flex-direction: column
+		gap: 18px
+		&__Culture
+			width: 366px
+			h2
+				font-size: 18px
+				text-align: center
+			p
+				margin-top: 16px
+				font-size: 15px
+				line-height: 22px
+				text-align: center
+		&__Aside
+			width: 240px	
+			height: 145px
+			margin: 0 auto
+			justify-content: space-between
+		&__Box
+			img
+				width: 50px
+				height: 50px
+				h5
+					font-size: 10px
+	.Footer
+		padding: 0 12px 12px 12px
+		margin-top: 30px
+		&__Wrapper
+			padding: 17px 56px 0 56px
+			border-radius: 8px
+
+		h3
+			font-size: 18px
+		p
+			width: 253px
+			margin: 0 auto
+			margin-top: 10px
+			font-size: 10px
+			line-height: 11px
+		form
+			margin-top: 10px
+
