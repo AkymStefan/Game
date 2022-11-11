@@ -1,0 +1,101 @@
+@media (max-width: 768px)
+
+
+@media (max-width: 575px)
+	.Container
+		padding: 12px 12px 0 12px
+	.Header
+		height: 36px
+		&__Logo
+			font-size: 24px
+		&__Menu
+			position: fixed
+			top: -100%
+			left: 0
+			width: 100%	
+			height: 100vh
+			padding: 12px
+			flex-direction: column
+			justify-content: center
+			align-items: center
+			gap: 30px
+			// background-color: rgba(192,192,192, .8 ) 
+			background: radial-gradient(circle, rgba(51,83,238,1) 0%, rgba(176,131,224,1) 100%)
+			transition: 0.6s all
+			z-index: 30
+			li
+				a
+					color: #0b010d
+					font-size: 20px
+		&__MenuActive
+			top: 0						
+		&__Hamburger
+			display: block
+			position: absolute
+			right: 12px
+			top: 20px
+			width: 26px
+			height: 16px
+			z-index: 30
+			div
+				display: block
+				width: 100%
+				height: 2px
+				margin-bottom: 5px
+				background: #FFFFFF
+				transition: 0.6s all
+		&__HamburgerActive
+			div
+				margin-bottom: -2px
+				&:nth-child(1)
+					transform: translateY(3px)  rotate(-45deg)
+				&:nth-child(2)
+					display: none
+				&:nth-child(3)
+					transform: translateY(3px) rotate(45deg)
+	.SubHeader
+		height: 36px
+		padding: 0
+		margin-top: 32px
+		&__Wrapper
+			select
+				width: 145px
+	.Gamers
+		margin-top: 32px
+		&__List
+			gap: 36px
+			overflow-x: auto
+		&__List::-webkit-scrollbar
+			height: 8px
+		&__List::-webkit-scrollbar-track
+			background: #C993D4
+			border-radius: 4px
+		&__List::-webkit-scrollbar-thumb
+			background: #BC3CD8
+			border-radius: 4px
+				
+	.Pagination
+		padding: 0
+		margin-top: 24px
+	.Footer
+		padding: 0 12px 12px 12px
+		margin-top: 24px
+		&__Wrapper
+			padding: 5px 0 0 0
+			h3
+				font-size: 18px
+			p
+				width: 253px
+				margin: 0 auto
+				margin-top: 10px
+				font-size: 10px
+			form
+				margin-top: 10px
+				input
+					height: 33px
+					font-size: 12px
+				button
+					height: 33px
+					font-size: 14px
+
+			
