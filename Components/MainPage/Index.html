@@ -13,14 +13,21 @@
 <body>
 	<main class="Container">
 	<header class="Header">
-			<a class="Header__Logo" href="#">Light</a>
-				<nav>
+			<a class="Header__Logo" href="Index.html">Light</a>
+				<nav class="Header__Container">
 					<ul class="Header__Menu">
-						<li class="Header__Menu__Link"><a href="../MainPage/Index.html">Home</a></li>
-						<li class="Header__Menu__Link"><a href="../GamesPage/Games.html">Games</a></li>
-						<li class="Header__Menu__Link"><a href="../UserPage/User.html">Users</a></li>
-						<li><button class="Header__Button" type="submit">Sign In</button></li>
+						<li class="Header__Link"><a href="../MainPage/Index.html">Home</a></li>
+						<li class="Header__Link"><a href="../GamesPage/Games.html">Games</a></li>
+						<li class="Header__Link"><a href="../UserPage/User.html">Users</a></li>
+						<li class="Header__Link"><button id="open-Popup" class="Header__btn open-Popup" type="submit">Sign In</button></li>
 					</ul>
+					<div class="userProfile"><img class="user-Profile" src="../../assets/icons/people/Ellipse1.svg" alt="img"></div>
+					<div class="selectProfile">
+						<select name="" id="">
+							<option value=""></option>
+							<option value=""></option>
+						</select>
+					</div>
 					<div class="Header__Hamburger">
 						<div></div>
 						<div></div>
@@ -28,7 +35,20 @@
 					</div>	
 				</nav>			
 			<!-- <div class="Header__Gradient"></div> -->
-	</header>   
+	</header>  
+	<div class="popup" id="popup">
+		<div class="backdrop"></div>
+		<div class="popup__body" id="popup__body">
+			<div class="popup__content">
+				<h2 class="popup__header">Authorization</h2>
+				<form action="">
+					<input placeholder="Email" type="Email"> 
+					<input placeholder="Password" type="password">
+					<button type="submit">Sign in</button>
+				</form>
+			</div>
+		</div>
+	 </div> 
 		<section class="Hero">
 			<div class="Hero__Visual">
 				<h1>Let’s Explore <br>
@@ -190,6 +210,8 @@
 		</div>
 	</footer>
 	<script src="../../js/Hamburger.js"></script>
+	<!-- <script src="../../js/Popups.js"></script> -->
+	<script src="../../js/popup.js"></script>
 </body>
 </html>
 

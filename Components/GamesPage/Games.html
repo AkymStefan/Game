@@ -20,7 +20,7 @@
 						<li class="Header__Menu__Link"><a href="../MainPage/Index.html">Home</a></li>
 						<li class="Header__Menu__Link"><a href="#">Games</a></li>
 						<li class="Header__Menu__Link"><a href="../UserPage/User.html">Users</a></li>
-						<li class=""><button class="Header__Button" type="submit">Sign In</button></li>
+						<li class=""><button id="open-Popup" class="Header__Button" type="submit">Sign In</button></li>
 					</ul>
 					<div class="Header__Hamburger">
 						<div></div>
@@ -31,6 +31,21 @@
 			</div>
 			<!-- <div class="Header__Gradient"></div> -->
 		</header> 
+		<div class="popup" id="popup">
+			<div class="backdrop"></div>
+			<div class="popup__body" id="popup__body">
+				<div class="popup__content">
+					<h2 class="popup__header">Add New Game</h2>
+					<form action="">
+						<input placeholder="Game name" type="text">
+						<input placeholder="Game description" type="text">
+						<input placeholder="Game review" type="text">
+						<input placeholder="Game image" type="text">
+						<button type="submit">Add New Game</button>
+					</form>
+				</div>
+			</div>
+		</div>
 		<section class="SubHeader">
 			<h2>VR Games</h2>
 				<div class="SubHeader__Wrapper">
@@ -228,5 +243,6 @@
 		</div>
 	</footer>
 	<script src="../../js/Hamburger.js"></script>
+	<script src="../../js/popup.js"></script>
 </body>
 </html>
