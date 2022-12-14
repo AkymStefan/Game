@@ -13,15 +13,23 @@
 <body>  
 	<main class="Container">
 		<header class="Header">
-			<a class="Header__Logo" href="#">Light</a>
+			<a class="Header__Logo" href="../MainPage/Index.html">Light</a>
 			<div class="Header__Wrapper">
 				<nav>
 					<ul class="Header__Menu">
 						<li class="Header__Menu__Link"><a href="../MainPage/Index.html">Home</a></li>
-						<li class="Header__Menu__Link"><a href="#">Games</a></li>
+						<li class="Header__Menu__Link"><a href="#"><span>Games</span></a></li>
 						<li class="Header__Menu__Link"><a href="../UserPage/User.html">Users</a></li>
 						<li class=""><button id="open-Popup" class="Header__Button" type="submit">Sign In</button></li>
 					</ul>
+					<div class="User">
+						<div class="User__Profile"><img id="Open-Options" class="Open-Options" src="../../assets/icons/people/Ellipse1.svg" alt="img"></div>
+						<div id="Options" class="User__Options">	
+							<div class="User__Arrow"><img src="../../assets/icons/UserArrow.png" alt="arrow"></div>
+							<a class="User__Link" href="">My Profile</a>
+							<a class="User__Link" href="">Log Out</a>
+						</div>
+					</div>
 					<div class="Header__Hamburger">
 						<div></div>
 						<div></div>
@@ -34,8 +42,35 @@
 		<div class="popup" id="popup">
 			<div class="backdrop"></div>
 			<div class="popup__body" id="popup__body">
-				<div class="popup__content">
-					<h2 class="popup__header">Add New Game</h2>
+				<div id="popup__content" class="popup__content">
+					<h2 class="popup__header">Authorization</h2>
+					<form action="">
+						<input placeholder="Email" type="Email"> 
+						<input placeholder="Password" type="password">
+						<button type="submit">Sign in</button>
+					</form>
+				</div>
+			</div>
+		 </div> 
+		<section class="SubHeader">
+			<h2>VR Games</h2>
+				<div class="SubHeader__Wrapper">
+					<button id="Open-Games">Add New Game</button>
+					<!-- <div class="ArrowWrapper"> -->
+						<!-- <div class="ArrowWrapper__Custom"></div> -->
+						<select class="SubHeader__Select" name="" id="">
+							<option selected value="">Sort By Date</option>
+							<option value="">New First</option>
+							<option value="">New Last</option>
+						</select>
+					<!-- </div> -->
+				</div>
+		</section>
+		<div class="AddGames" id="AddGames">
+			<div class="CloseBody"></div>
+			<div class="AddGames__body" id="AddGames__body">
+				<div id="AddGames__content" class="AddGames__content">
+					<h2 class="AddGames__header">Add New Game</h2>
 					<form action="">
 						<input placeholder="Game name" type="text">
 						<input placeholder="Game description" type="text">
@@ -46,16 +81,6 @@
 				</div>
 			</div>
 		</div>
-		<section class="SubHeader">
-			<h2>VR Games</h2>
-				<div class="SubHeader__Wrapper">
-						<button>Add New Game</button>
-							<select name="" id="">
-								<option value="">Sort By Date</option>
-								<option value="">Sort By Rating</option>
-							</select>
-				</div>
-		</section>
 		<section class="Games">
 			<ul>
 				<li>
@@ -244,5 +269,7 @@
 	</footer>
 	<script src="../../js/Hamburger.js"></script>
 	<script src="../../js/popup.js"></script>
+	<script src="../../js/User.js"></script>
+	<script src="../../js/AddGame.js"></script>
 </body>
 </html>

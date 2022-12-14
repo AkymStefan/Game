@@ -34,15 +34,19 @@ body
 		align-items: center
 		gap: 42px
 		list-style-type: none
-		li
-			a
-				color: #FFFFFF
-				text-decoration: none
-				&:hover
-					background-image: linear-gradient(99.05deg, #BC3CD8 0.07%, #C54B8C 106.32%)
-					background-clip: text
-					color: transparent
-					transition: 0.3s
+	&__Link
+		a
+			color: #FFFFFF
+			text-decoration: none
+			&:hover
+				background-image: linear-gradient(99.05deg, #BC3CD8 0.07%, #C54B8C 106.32%)
+				background-clip: text
+				color: transparent
+				transition: 0.3s
+		span
+			background-image: linear-gradient(99.05deg, #BC3CD8 0.07%, #C54B8C 106.32%)
+			background-clip: text
+			color: transparent
 	&__Button
 		width: 112px
 		height: 44px
@@ -59,6 +63,116 @@ body
 			box-shadow: 0 0 11px #f4ebebc3
 	&__Hamburger
 		display: none
+.User
+	display: flex
+	flex-direction: column
+	align-items: flex-end
+	display: none
+	position: absolute
+	top: 20px
+	right: 0px
+	&__Profile
+		img
+			cursor: pointer
+	&__Options
+		display: none
+		width: 135px
+		height: 95px
+		margin-top: 20px
+		padding: 16px
+		flex-direction: column
+		background: #000000
+		border: 1px solid #BC3CD8
+		border-radius: 6px
+		a
+			margin-top: 5px
+			color: #F2F2F2
+			text-decoration: none
+			font-weight: 700
+			font-size: 14px
+	&__Arrow
+		padding-left: 90px
+		img
+			width: 12px
+			height: 7px
+			cursor: pointer
+.active-options
+	display: flex
+
+.popup
+	position: fixed
+	width: 100%
+	height: 100%
+	// background: rgba(95, 95, 95, 0.6)
+	background: transparent
+	top: 0
+	left: 0
+	transition: all 0.1s
+	opacity: 0
+	visibility: hidden
+	z-index: 10
+	&__body
+		width: 100%
+		height: 100%
+		display: flex
+		align-items: center
+		justify-content: center
+	&__content
+		width: 592px
+		padding: 16px
+		position: relative
+		background-color: #010101
+		border-radius: 6px
+		transition: all 1s 
+		transform: perspective(600px) translate(0px, -100%) rotateX(45deg)
+		opacity: 1
+	&__header
+		padding: 16px
+		border-radius: 0px 64px 0px 0px
+		font-weight: 600
+		font-size: 21px
+		color: #FFFFFF
+		background: #534686
+	form
+		display: flex
+		flex-direction: column
+		align-items: center
+		gap: 16px
+		margin-top: 14px
+		input
+			width: 524px
+			padding: 18px 32px
+			background: #000000
+			border: 2px solid #C8D1E6
+			border-radius: 5px
+			font-weight: 600
+			font-size: 18px
+			color: #FFFFFF
+		button
+			width: 80px
+			height: 36px
+			background: linear-gradient(99.05deg, #BC3CD8 0.07%, #C54B8C 106.32%)
+			border-radius: 6px
+			border: none
+			font-weight: 700
+			font-size: 16px
+			color: #FFFFFF
+			&:hover
+				transform: scale(1.1)
+				transition: 0.3s
+				box-shadow: 0 0 11px #f4ebebc3		
+.popup__active	
+	background: rgba(95, 95, 95, 0.6)
+	opacity: 1
+	visibility: visible
+.popup-content
+	transform: perspective(600px) translate(0px, 0%) rotateX(0deg)
+	opacity: 1
+.backdrop
+	position: absolute
+	width: 100%
+	height: 100%
+	cursor: pointer
 
 .SubHeader
 	display: flex
@@ -72,18 +186,31 @@ body
 	&__Wrapper
 		display: flex
 		gap: 32px
-		select
-			width: 160px
-			height: 36px
-			padding: 7px 15px 7px 9px
-			background: #0E0E0E
-			border: 1px solid #BC3CD8
-			border-radius: 6px
-			font-weight: 500
-			font-size: 14px
-			color: #ffff
+	&__Select
+		width: 160px
+		height: 36px
+		padding: 7px 15px 7px 9px
+		background: #0E0E0E
+		border: 1px solid #BC3CD8
+		border-radius: 6px
+		font-weight: 500
+		font-size: 14px
+		color: #ffff
+		-moz-appearance: none
+		-webkit-appearance: none
+		appearance: none
+		cursor: pointer
+		background-image: url('../../assets/icons/SelectArrow.png')
+		background-repeat: no-repeat
+		background-size: 10px
+		background-position: 135px 15px
+		outline: none
+			// letter-spacing: 3px
+		&::-ms-expand
+			display: none
 
 .Gamers
+	position: relative
 	display: flex
 	justify-content: center
 	ul
@@ -101,10 +228,10 @@ body
 			flex-direction: column
 			align-items: center
 			gap: 28px
-			div
-				display: flex
-				align-items: center
-				height: 44px
+			// div
+			// 	display: flex
+			// 	align-items: center
+			// 	height: 44px
 	&__Avatar
 		img
 			width: 44px
@@ -115,11 +242,93 @@ body
 		border-radius: 100%
 		background: #FFFFFF			
 	&__Actions
-		padding: 12px 0
+		height: 44px
+		position: relative
+		// padding: 12px 0
 		display: flex
 		flex-direction: column
+		justify-content: center
 		align-items: center
 		gap: 2px
+		cursor: pointer
+	&__ActionsHead
+		height: 44px
+		display: flex
+		align-items: center
+	&__AvatarHead
+		height: 44px
+		display: flex
+		align-items: center
+	&__Avatar
+		height: 44px
+		display: flex
+		align-items: center
+	&__NameUser
+		height: 44px
+		display: flex
+		align-items: center
+	&__Country
+		height: 44px
+		display: flex
+		align-items: center
+	&__Age
+		height: 44px
+		display: flex
+		align-items: center
+	&__Email
+		height: 44px
+		display: flex
+		align-items: center
+	&__Role
+		height: 44px
+		display: flex
+		align-items: center
+	&__BoxActions
+		// position: relative
+	&__Admin
+		position: relative
+		width: 5px
+		height: 5px
+		border-radius: 100%
+		background: #FFFFFF
+
+
+.RoleAdmin
+	position: absolute
+	top: 0px
+	right: 15px
+	display: none
+	flex-direction: column
+	gap: 10px
+	width: 116px
+	height: 124px
+	padding: 16px
+	background: #000000
+	border: 1px solid #BC3CD8
+	border-radius: 6px
+	z-index: 20
+	a
+		color: #F2F2F2
+		text-decoration: none
+		font-family: 'Inter'
+		font-style: normal
+		font-weight: 400
+		font-size: 13px
+.openAdmin
+	display: flex
+.adminClose
+	display: none
+	position: absolute
+	// top: 2px
+	// right: 2px
+	width: 100%
+	height: 100%
+	// cursor: pointer
+	// rgba: (0, 0, 0, 0.1)
+	z-index: 10
+.AdminCloset
+	display: block
+
 
 .Pagination
 	padding: 33px 0

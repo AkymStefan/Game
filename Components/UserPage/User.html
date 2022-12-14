@@ -12,37 +12,60 @@
 
 </head>
 <body>
+    <div class="adminClose"></div>
     <main class="Container">
         <header class="Header">
-			<a class="Header__Logo" href="#">Light</a>
-			<div class="Header__Wrapper">
-				<nav>
+			<a class="Header__Logo" href="../MainPage/Index.html">Light</a>
+			<!-- <div class="Header__Wrapper"> -->
+				<nav class="Header__Container">
 					<ul class="Header__Menu">
-						<li class="Header__Menu__Link"><a href="../MainPage/Index.html">Home</a></li>
-						<li class="Header__Menu__Link"><a href="../GamesPage/Games.html">Games</a></li>
-						<li class="Header__Menu__Link"><a href="#">Users</a></li>
-						<li class=""><button class="Header__Button" type="submit">Sign In</button></li>
+						<li class="Header__Link"><a href="../MainPage/Index.html">Home</a></li>
+						<li class="Header__Link"><a href="../GamesPage/Games.html">Games</a></li>
+						<li class="Header__Link"><a href="#"><span>Users</span></a></li>
+						<li class="Header__Link"><button id="open-Popup" class="Header__Button" type="submit">Sign In</button></li>
 					</ul>
+                    <div class="User">
+						<div class="User__Profile"><img id="Open-Options" class="Open-Options" src="../../assets/icons/people/Ellipse1.svg" alt="img"></div>
+						<div id="Options" class="User__Options">	
+							<div class="User__Arrow"><img src="../../assets/icons/UserArrow.png" alt="arrow"></div>
+							<a class="User__Link" href="">My Profile</a>
+							<a class="User__Link" href="">Log Out</a>
+						</div>
+					</div>
                     <div class="Header__Hamburger">
 						<div></div>
 						<div></div>
 						<div></div>
 					</div>
 				</nav>
-			</div>
+			<!-- </div> -->
 		</header> 
+        <div class="popup" id="popup">
+            <div class="backdrop"></div>
+            <div class="popup__body" id="popup__body">
+                <div id="popup__content" class="popup__content">
+                    <h2 class="popup__header">Authorization</h2>
+                    <form action="">
+                        <input placeholder="Email" type="Email"> 
+                        <input placeholder="Password" type="password">
+                        <button type="submit">Sign in</button>
+                    </form>
+                </div>
+            </div>
+         </div> 
         <section class="SubHeader">
 			<h2>VR Games</h2>
 				<div class="SubHeader__Wrapper">
-                        <select name="" id="">
-                            <option value="">Sort By Date</option>
-                            <option value="">Sort By Rating</option>
+                        <select class="SubHeader__Select" name="" id="">
+                            <option selected value="">Sort By Date</option>
+							<option value="">New First</option>
+							<option value="">New Last</option>
                         </select>
 				</div>
 		</section>
         <section class="Gamers">
             <ul class="Gamers__List">
-                <li class="Gamers__Avatar">
+                <li class="Gamers__Box">
                     <div class="Gamers__AvatarHead">Avatar</div>
                     <div class="Gamers__Avatar"><img src="../../assets/icons/people/Ellipse3.svg" alt="Avatar"></div>
                     <div class="Gamers__Avatar"><img src="../../assets/icons/people/Ellipse3.svg" alt="Avatar"></div>
@@ -50,15 +73,15 @@
                     <div class="Gamers__Avatar"><img src="../../assets/icons/people/Ellipse3.svg" alt="Avatar"></div>
                     <div class="Gamers__Avatar"><img src="../../assets/icons/people/Ellipse3.svg" alt="Avatar"></div>
                 </li>
-                <li class="Gamers__Name">
-                    <div class="Gamers__Name">Name</div>
-                    <div class="Gamers__Name">Andrzey Dumbra</div>
-                    <div class="Gamers__Name">Viktor Dumbra</div>
-                    <div class="Gamers__Name">Oleg Dumbra</div>
-                    <div class="Gamers__Name">Oleg Dumbra</div>
-                    <div class="Gamers__Name">Oleg Dumbra</div>
+                <li class="Gamers__Box">
+                    <div class="Gamers__NameUser">Name</div>
+                    <div class="Gamers__NameUser">Andrzey Dumbra</div>
+                    <div class="Gamers__NameUser">Viktor Dumbra</div>
+                    <div class="Gamers__NameUser">Oleg Dumbra</div>
+                    <div class="Gamers__NameUser">Oleg Dumbra</div>
+                    <div class="Gamers__NameUser">Oleg Dumbra</div>
                 </li>
-                <li class="Gamers__Country">
+                <li class="Gamers__Box">
                     <div class="Gamers__Country">Country</div>
                     <div class="Gamers__Country">Poland</div>
                     <div class="Gamers__Country">Ukraine</div>
@@ -66,7 +89,7 @@
                     <div class="Gamers__Country">Poland</div>
                     <div class="Gamers__Country">Poland</div>
                 </li>
-                <li class="Gamers__Age">
+                <li class="Gamers__Box">
                     <div class="Gamers__Age">Age</div>
                     <div class="Gamers__Age">17</div>
                     <div class="Gamers__Age">22</div>
@@ -74,7 +97,7 @@
                     <div class="Gamers__Age">17</div>
                     <div class="Gamers__Age">27</div>
                 </li>
-                <li class="Gamers__Email">
+                <li class="Gamers__Box">
                     <div class="Gamers__Email">Email</div>
                     <div class="Gamers__Email">email_examle@gmail.com</div>
                     <div class="Gamers__Email">email_examle@gmail.com</div>
@@ -82,7 +105,7 @@
                     <div class="Gamers__Email">email_examle@gmail.com</div>
                     <div class="Gamers__Email">email_examle@gmail.com</div>
                 </li>
-                <li class="Gamers__Role">
+                <li class="Gamers__Box">
                     <div class="Gamers__Role">Role</div>
                     <div class="Gamers__Role">admin</div>
                     <div class="Gamers__Role">moderator</div>
@@ -90,12 +113,19 @@
                     <div class="Gamers__Role">admin</div>
                     <div class="Gamers__Role">user</div>
                 </li>
-                <li class="Gamers__Actions">
-                    <div class="Gamers__Actions">Actions</div>                   
+                <li class="Gamers__BoxActions">
+                    <div class="Gamers__ActionsHead">Actions</div>                   
                     <div class="Gamers__Actions">
-                        <div class="Gamers_Active"></div>
-                        <div class="Gamers_Active"></div>
-                        <div class="Gamers_Active"></div>
+                        <div class="Gamers__Admin"></div>
+                        <div class="Gamers__Admin"></div>
+                        <div class="Gamers__Admin"></div>
+                        <div class="RoleAdmin">
+                            <!-- <div class="adminClose"></div> -->
+                                <a href="#">Send email</a>
+                                <a href="#">Change Role</a>
+                                <a href="#">Block </a>
+                                <a href="#">Delete </a>
+                        </div>
                     </div>
                     <div class="Gamers__Actions">
                         <div class="Gamers_Active"></div>
@@ -119,6 +149,12 @@
                     </div>
                 </li>
             </ul>
+            <!-- <div class="RoleAdmin">
+                <a href="#">Send email</a>
+                <a href="#">Change Role</a>
+                <a href="#">Block </a>
+                <a href="#">Delete </a>
+            </div> -->
         </section>
         <section class="Pagination">
 			<ul>
@@ -159,5 +195,7 @@
             </div>
         </footer>
         <script src="../../js/Hamburger.js"></script>
+        <script src="../../js/Popup.js"></script>
+        <script src="../../js/Role.js"></script>
 </body>
 </html>
